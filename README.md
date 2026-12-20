@@ -1,6 +1,9 @@
 ## Observing & Data Reduction Tutorials
 
-<img src="./docs/img.png" width="350"/>
+<p align="left">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./docs/img.png" width="350"/>
+</p>
 
 - [Magellan Observing Notes](docs/magellan_obsnotes_2025v1.pdf) \
 Tutorial for preparing optical multi-slit and near-IR echelle spectroscopy of galaxies with Magellan-Clay/LDSS3 and Magellan-Baade/FIRE, including links to the associated proposal, LDSS3 mask files, observing plans, and logs for the cluster lens MACSJ2243–0935 (2025).
