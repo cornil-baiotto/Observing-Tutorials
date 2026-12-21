@@ -2,7 +2,7 @@
 
 <p align="left">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./docs/header.png" width="350"/>
+  <img src="./docs/img/header.png" width="350"/>
 </p>
 
 - [LDSS3 and FIRE observing notes](docs/magellan_obsnotes_2025v1.pdf) \
