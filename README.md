@@ -2,7 +2,7 @@
 
 <p align="left">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./docs/img.png" width="350"/>
+  <img src="./docs/header.png" width="350"/>
 </p>
 
 - [Magellan Observing Notes](docs/magellan_obsnotes_2025v1.pdf) \
